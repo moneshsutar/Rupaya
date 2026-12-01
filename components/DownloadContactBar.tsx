@@ -10,7 +10,7 @@ export default function DownloadContactBar() {
       <motion.a
         whileHover={{ scale: 1.02 }}
         whileTap={{ scale: 0.98 }}
-        href="https://wa.me/918431644024"
+        href="https://wa.me/9130120196"
         target="_blank"
         rel="noopener noreferrer"
         className="golden-button-shine w-full md:w-auto min-w-[260px] flex items-center justify-center gap-3 py-4 px-6 rounded-lg text-lg cursor-pointer"
